@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bluebird Technologies and Solutions - Интелигентни технологии за бизнеса и дома.">
+    <title>Bluebird Technologies and Solutions</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            scroll-behavior: smooth;
+            background-color: #ffffff; /* Sky Blue Background */
+        }
+        .hero {
+    position: relative;
+    background: url('chip_circuit_processor_140251_1600x900.jpg') center/cover no-repeat;
+    min-height: 90vh;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+        .hero::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+        }
+        .hero .container {
+            position: relative;
+            z-index: 2;
+        }
+        .hero img {
+            max-width: 150px;
+            margin-bottom: 20px;
+        }
+        .btn-primary {
+            background-color: #007bff;
+            border: none;
+        }
+        .btn-primary:hover {
+            background-color: #0056b3;
+        }
+        .btn-primary:focus, .btn-primary:active {
+            outline: none;
+            box-shadow: 0 0 10px rgba(0, 123, 255, 0.5);
+        }
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+    </style>
+</head>
+<script src="https://unpkg.com/scrollreveal"></script>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <img src="bbts_1_logo_transperant.jpg" alt="Company Logo">
+            <a class="navbar-brand" href="#">Bluebird Technologies and Solutions</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container">
+
+            <h1 class="display-4">Welcome to Bluebird Technologies and Solutions</h1>
+            <p class="lead">Innovative solutions for a smarter and connected world</p>
+            <a href="#services" class="btn btn-primary btn-lg">Learn More</a>
+        </div>
+    </header>
+    
+    <!-- Services Section -->
+    <section id="services" class="py-5">
+        <div class="container text-center">
+            <h2>Our Services</h2>
+            <p>Providing cutting-edge technology solutions for businesses and homes.</p>
+            <div class="row">
+                <div class="col-md-3">
+                    <h4>Access Control</h4>
+                    <img src="Midwest-Alarm-Services_Blog-Images_0001_Types-of-access-control.jpg" alt="Access Control System" class="img-fluid mb-3">
+                    <p>Secure and efficient access management systems.</p>
+                </div>
+                <div class="col-md-3">
+                    <h4>Automation & Smart Home</h4>
+                    <img src="smart-home-3574541_960_720.jpg" alt="Smart Home Solutions" class="img-fluid mb-3">
+                    <p>Enhancing comfort and security through automation.</p>
+                </div>
+                <div class="col-md-3">
+                    <h4>Video Surveillance</h4>
+                    <img src="video-surveillance-as-a-service.jpg" alt="Video Surveillance System" class="img-fluid mb-3">
+                    <p>Advanced security with high-definition monitoring.</p>
+                </div>
+                <div class="col-md-3">
+                    <h4>Communication Networks</h4>
+                    <img src="networks-detail.jpg" alt="Communication Networks" class="img-fluid mb-3">
+                    <p>Reliable and scalable network infrastructure.</p>
+                </div>
+            </div>
+            <a href="services.html" class="btn btn-primary mt-4">View All Services</a>
+        </div>
+    </section>
+    
+</div>
+<footer class="bg-dark text-white py-4 mt-5">
+  <div class="container text-center">
+    <p class="mb-0">&copy; 2025 Bluebird Technologies. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  ScrollReveal().reveal('.card', {
+    distance: '50px',
+    duration: 800,
+    easing: 'ease-in-out',
+    origin: 'bottom',
+    interval: 100,
+  });
+</script>
+</body>
+</html>
